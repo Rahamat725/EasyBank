@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EasyBank</title>
+  <!-- font family -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+  <!-- daisyUI -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- style -->
+   <link rel="stylesheet" href="./style/style.css">
+</head>
+
+<body class="bg-slate-800">
+  <section class="max-w-md min-h-screen mx-auto py-6 bg-[#F4F5F7]">
+
+    <header class="mt-10">
+      <div class="flex justify-center items-center flex-col relative mt-36">
+        <img class="w-80 " src="./assets/bg.png" alt="">
+        <img class="w-16 absolute  mb-52" src="./assets/Group.png" alt="">
+      </div>
+    </header>
+
+    <!-- Login form -->
+    <div class="-mt-40">
+      <div class="flex justify-center items-center flex-col lg:flex-row-reverse rounded-3xl">
+
+        <div class="card bg-[#ffffff] w-full max-w-sm shrink-0 shadow-2xl">
+          <form class="card-body">
+            <fieldset class="fieldset">
+              <label class=" text-base font-medium">Mobile Number</label>
+              <input type="text" class="border-none rounded-3xl px-5 py-4 bg-[#f4f5f7]  text-base font-light"
+                placeholder="Enter Mobile no" required/>
+              <label class=" text-base font-medium">4 Digit Pin</label>
+              <input type="password" class="border-none px-5 py-4 rounded-3xl bg-[#f4f5f7] font-light text-base"
+                placeholder="Enter 4 Digit Pin" required/>
+
+              <button class=" rounded-3xl bg-[#1A77F2] text-white py-3 px-5 font-semibold text-2xl mt-4">Login</button>
+            </fieldset>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="./script/login.js"></script>
+</body>
+
+</html>
